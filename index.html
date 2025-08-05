@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Document</title>
+</head>
+<body>
+
+  <div class="user__name">
+    <div class="user__name--id">
+      <img src="./image/OIP.webp" alt="user image" />
+      <h1>Enter your mail !</h1>
+    <div class="user__input-box">
+        <input type="email" id="userEmail" placeholder="                  @gmail.com" />
+        <button class="user__name__button--active" onclick="showUserName()">
+          User name ?
+        </button>
+    </div>
+      <a href="./!/cantsee.html">you can't register? click here!</a>
+    </div>
+  </div>
+
+  <script>
+    function showUserName() {
+      const userEmail = document.getElementById("userEmail").value;
+      const userName = userEmail.split("@");
+      alert("your user name is : " + userName[0]);
+    }
+  </script>
+
+  <script src="./app.js"></script>
+</body>
+</html>
